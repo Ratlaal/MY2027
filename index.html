@@ -882,7 +882,7 @@
 
         <!-- 11. How many times? (4) -->
         <div class="card col-4" data-card="did" style="--c-tint:rgba(214,178,76,0.16);--dot:#e8d36f">
-          <div class="card-head"><h3><i class="accent-dot"></i><span id="did-title">How many times?</span></h3><small id="did-streak"></small></div>
+          <div class="card-head"><h3><i class="accent-dot"></i><span id="did-title">Customize in settings</span></h3><small id="did-streak"></small></div>
           <div class="card-art" id="art-did"></div>
           <div class="weight-stepper" style="margin:6px 0">
             <button type="button" id="did-minus" class="big-step" aria-label="Decrease">−</button>
@@ -1373,7 +1373,7 @@
             ['sleep', 'Sleep'], ['steps', 'Steps'], ['screen', 'Screen time'],
             ['study', 'Study & Focus'], ['priorities', 'Top 3 Priorities'], ['weight', 'Weight'],
             ['cal', 'Calories'], ['water', 'Water'], ['workout', 'Workout'],
-            ['mood', 'Mood'], ['did', 'How many times?'], ['salat', 'Prayer'],
+            ['mood', 'Mood'], ['did', 'Customize in settings'], ['salat', 'Prayer'],
             ['spent', 'Spent today'], ['good', 'One good thing']
           ];
 
@@ -1383,7 +1383,7 @@
     let seasonMode = get('season', 'auto');
     let festivalMode = get('festival', 'auto');
     let hijriOffset = get('hijriOffset', 0);
-    let didLabel = get('didLabel', 'How many times?');
+    let didLabel = get('didLabel', 'Customize in settings');
     let hiddenCards = get('hiddenCards', []);
 
     const salatCount = e => e?.salat ? SALAT_KEYS.filter(k => e.salat[k]).length : 0;
