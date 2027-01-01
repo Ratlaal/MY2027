@@ -741,7 +741,7 @@
         <div class="card col-4" data-card="steps" style="--c-tint:rgba(36,158,150,0.20);--dot:#72e0bd">
           <div class="card-head"><h3><i class="accent-dot"></i>Steps</h3><small id="steps-badge"></small></div>
           <div class="card-art" id="art-steps"></div>
-          <input type="number" data-k="steps" min="0" max="100000" placeholder="Type your steps">
+          <input type="number" data-k="steps" min="0" max="100000" placeholder="Type your steps" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric">
           <div class="chips">
             <button data-add="steps" data-n="1000">+1k</button>
             <button data-add="steps" data-n="2500">+2.5k</button>
@@ -780,7 +780,7 @@
               <div class="study-ring-time" id="live-timer">00:00:00</div>
             </div>
             <div class="study-controls">
-              <input type="text" id="study-topic" maxlength="60" placeholder="Optional topic (e.g. Algorithms)...">
+              <input type="text" id="study-topic" maxlength="60" placeholder="Optional topic (e.g. Algorithms)..." autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
               <div class="chips" style="margin-top:2px" id="timer-actions">
                 <button id="t-start" class="on">▶ Start</button>
                 <button id="t-pause" hidden>Pause</button>
@@ -816,7 +816,7 @@
           <div class="weight-stepper">
             <button type="button" id="w-m5" aria-label="Decrease 0.5">−.5</button>
             <button type="button" id="w-m1" class="big-step" aria-label="Decrease 0.1">−</button>
-            <input type="number" data-k="weight" min="20" max="300" step="0.1" placeholder="–">
+            <input type="number" data-k="weight" min="20" max="300" step="0.1" placeholder="–" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="decimal">
             <button type="button" id="w-p1" class="big-step" aria-label="Increase 0.1">+</button>
             <button type="button" id="w-p5" aria-label="Increase 0.5">+.5</button>
           </div>
@@ -835,7 +835,7 @@
               </g>
             </svg>
           </div>
-          <input type="number" data-k="cal" min="0" max="15000" placeholder="Total kcal today">
+          <input type="number" data-k="cal" min="0" max="15000" placeholder="Total kcal today" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric">
           <div class="chips">
             <button data-add="cal" data-n="250">+250</button>
             <button data-add="cal" data-n="500">+500</button>
@@ -850,7 +850,7 @@
           <div class="card-art" id="art-water"></div>
           <div class="weight-stepper" style="margin:6px 0">
             <button type="button" id="wa-minus" class="big-step" aria-label="Remove glass">−</button>
-            <input type="number" data-k="water" min="0" max="30" step="1" placeholder="0" style="width:74px">
+            <input type="number" data-k="water" min="0" max="30" step="1" placeholder="0" style="width:74px" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric">
             <button type="button" id="wa-plus" class="big-step" aria-label="Add glass">+</button>
           </div>
           <div class="water-dots" id="water-dots"></div>
@@ -865,7 +865,7 @@
             <button data-v="Walking">🚶 Walking</button>
             <button data-v="Other">✨ Other</button>
           </div>
-          <input type="number" data-k="workoutMin" min="0" max="600" placeholder="Workout minutes (optional)">
+          <input type="number" data-k="workoutMin" min="0" max="600" placeholder="Workout minutes (optional)" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric">
         </div>
 
         <!-- 10. How was today? (4) -->
@@ -886,7 +886,7 @@
           <div class="card-art" id="art-did"></div>
           <div class="weight-stepper" style="margin:6px 0">
             <button type="button" id="did-minus" class="big-step" aria-label="Decrease">−</button>
-            <input type="number" data-k="didCount" min="0" max="99" step="1" placeholder="0" style="width:74px">
+            <input type="number" data-k="didCount" min="0" max="99" step="1" placeholder="0" style="width:74px" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric">
             <button type="button" id="did-plus" class="big-step" aria-label="Increase">+</button>
           </div>
         </div>
@@ -914,7 +914,7 @@
         <div class="card col-6" data-card="spent" style="--c-tint:rgba(196,86,112,0.18);--dot:#ff9f9f">
           <div class="card-head"><h3><i class="accent-dot"></i>Spent today (৳)</h3><small id="spent-badge"></small></div>
           <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-            <input type="number" data-k="spent" min="0" max="10000000" placeholder="0" style="max-width:140px;font-family:'Fraunces',serif;font-size:24px;padding:6px 12px">
+            <input type="number" data-k="spent" min="0" max="10000000" placeholder="0" style="max-width:140px;font-family:'Fraunces',serif;font-size:24px;padding:6px 12px" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric">
             <div class="chips" style="margin-top:0">
               <button data-add="spent" data-n="50">+50</button>
               <button data-add="spent" data-n="100">+100</button>
@@ -923,7 +923,7 @@
           </div>
           <div class="meter" id="spent-meter-wrap"><i id="spent-meter" style="width:0%;--m-a:#72e0bd;--m-b:#ffd58a"></i></div>
           <div class="exp-form">
-            <input type="number" id="exp-amt" min="1" placeholder="৳">
+            <input type="number" id="exp-amt" min="1" placeholder="৳" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric">
             <select id="exp-cat">
               <option>Food</option>
               <option>Transport</option>
@@ -931,7 +931,7 @@
               <option>Shopping</option>
               <option>Other</option>
             </select>
-            <input type="text" id="exp-note" class="exp-note" maxlength="40" placeholder="Short note">
+            <input type="text" id="exp-note" class="exp-note" maxlength="40" placeholder="Short note" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
             <button type="button" id="exp-add" class="primary" style="padding:8px 14px">+ Add</button>
           </div>
           <div class="exp-chips" id="exp-chips"></div>
@@ -943,7 +943,7 @@
             <h3><i class="accent-dot"></i>One good thing</h3>
             <button type="button" id="view-memories" style="padding:4px 10px;font-size:11.5px;border-radius:999px">View memories →</button>
           </div>
-          <input type="text" data-k="good" maxlength="200" placeholder="Write one highlight or gratitude note from today...">
+          <input type="text" data-k="good" maxlength="200" placeholder="Write one highlight or gratitude note from today..." autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
         </div>
       </div>
 
@@ -1008,7 +1008,7 @@
             <button type="button" id="surprise-me" style="padding:5px 11px;font-size:12px;border-radius:999px">✨ Surprise me</button>
           </div>
         </div>
-        <input type="text" id="good-search" placeholder="Search memories...">
+        <input type="text" id="good-search" placeholder="Search memories..." autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
         <div class="good-list" id="good-list"></div>
       </div>
     </section>
@@ -1021,7 +1021,7 @@
       <div class="card" style="margin-top:14px;--c-tint:rgba(255,213,138,0.08)">
         <div class="card-head"><h3><i class="accent-dot"></i>Profile &amp; Appearance</h3></div>
         <div class="grid targets-grid" style="margin-top:0">
-          <label>Your name<input type="text" id="set-name" maxlength="40" placeholder="Ratul"></label>
+          <label>Your name<input type="text" id="set-name" maxlength="40" placeholder="Ratul" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other"></label>
           <label>Theme
             <div class="chips" id="theme-pick" style="margin-top:2px">
               <button type="button" data-theme="dark">🌙 Dark</button>
@@ -1036,7 +1036,7 @@
               <button type="button" class="swatch" data-accent="rose" style="--sw:#f3a6c8;background:#f3a6c8" aria-label="Rose"></button>
             </div>
           </label>
-          <label>Custom "Did You?" habit label<input type="text" id="set-did-label" maxlength="32" placeholder="Did You?"></label>
+          <label>Custom "Did You?" habit label<input type="text" id="set-did-label" maxlength="32" placeholder="Did You?" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other"></label>
           <label>Banner Scenery
             <div class="chips" id="scenery-pick" style="margin-top:2px">
               <button type="button" data-scenery="hills">⛰️ Nature Hills</button>
@@ -1083,14 +1083,14 @@
       <div class="card" style="margin-top:14px;--c-tint:rgba(255,255,255,0.045)">
         <div class="card-head"><h3><i class="accent-dot"></i>My targets</h3></div>
         <div class="grid targets-grid" style="margin-top:0">
-          <label>Goal weight (kg)<input type="number" data-g="weight"></label>
-          <label>Daily steps<input type="number" data-g="steps"></label>
-          <label>Sleep (hours)<input type="number" data-g="sleep" step="0.5"></label>
-          <label>Screen limit (hours)<input type="number" data-g="screen" step="0.5"></label>
-          <label>Study (minutes)<input type="number" data-g="study"></label>
-          <label>Calories (kcal)<input type="number" data-g="cal"></label>
-          <label>Water (glasses)<input type="number" data-g="water"></label>
-          <label>Daily budget (৳)<input type="number" data-g="budget"></label>
+          <label>Goal weight (kg)<input type="number" data-g="weight" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric"></label>
+          <label>Daily steps<input type="number" data-g="steps" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric"></label>
+          <label>Sleep (hours)<input type="number" data-g="sleep" step="0.5" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="decimal"></label>
+          <label>Screen limit (hours)<input type="number" data-g="screen" step="0.5" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="decimal"></label>
+          <label>Study (minutes)<input type="number" data-g="study" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric"></label>
+          <label>Calories (kcal)<input type="number" data-g="cal" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric"></label>
+          <label>Water (glasses)<input type="number" data-g="water" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric"></label>
+          <label>Daily budget (৳)<input type="number" data-g="budget" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" inputmode="numeric"></label>
         </div>
       </div>
 
@@ -1106,10 +1106,12 @@
         </div>
         <div id="cloud-login-box">
           <small style="display:block;margin-bottom:10px">Sign in with your Supabase user account to keep your phone, PC, and widgets synced in real time.</small>
-          <div class="grid targets-grid" style="margin-top:0">
-            <label>Email<input type="email" id="cloud-email" placeholder="you@example.com" autocomplete="email"></label>
-            <label>Password<input type="password" id="cloud-pass" placeholder="Your password" autocomplete="current-password"></label>
-          </div>
+          <form id="cloud-login-form" onsubmit="return false;" autocomplete="on">
+            <div class="grid targets-grid" style="margin-top:0">
+              <label>Email<input type="email" id="cloud-email" name="username" placeholder="you@example.com" autocomplete="username"></label>
+              <label>Password<input type="password" id="cloud-pass" name="password" placeholder="Your password" autocomplete="current-password"></label>
+            </div>
+          </form>
           <div class="chips" style="margin-top:12px">
             <button type="button" id="cloud-signin" class="primary">Sign in &amp; Sync</button>
             <button type="button" id="cloud-signup">Create account</button>
@@ -2430,7 +2432,7 @@
       $('#prio-list').innerHTML = prios.map((p, idx) =>
         `<div class="prio-row ${p.done ? 'done' : ''}">
           <input type="checkbox" data-pc="${idx}" ${p.done ? 'checked' : ''}>
-          <input type="text" data-pt="${idx}" value="${esc(p.text)}" maxlength="90" placeholder="Priority ${idx + 1}...">
+          <input type="text" data-pt="${idx}" value="${esc(p.text)}" maxlength="90" placeholder="Priority ${idx + 1}..." autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
         </div>`
       ).join('');
       $('#o-prio').textContent = `${prioDone(e)} / 3`;
@@ -2586,13 +2588,13 @@
     function renderPicker() {
       const w = $('#picker-wrap');
       if (period === 'week') {
-        w.innerHTML = `<button id="p-prev" class="icon-btn">‹</button><input type="date" id="p-start" value="${pStart}" style="width:auto"><button id="p-next" class="icon-btn">›</button><button id="p-cur" style="padding:7px 12px;border-radius:999px;font-size:12px">Current</button>`;
+        w.innerHTML = `<button id="p-prev" class="icon-btn">‹</button><input type="date" id="p-start" value="${pStart}" style="width:auto" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other"><button id="p-next" class="icon-btn">›</button><button id="p-cur" style="padding:7px 12px;border-radius:999px;font-size:12px">Current</button>`;
         $('#p-start').onchange = e => { if (e.target.value) { pStart = e.target.value; stats(); } };
         $('#p-prev').onclick = () => { pStart = add(pStart, -7); renderPicker(); stats(); };
         $('#p-next').onclick = () => { pStart = add(pStart, 7); renderPicker(); stats(); };
         $('#p-cur').onclick = () => { pStart = add(today, -6); renderPicker(); stats(); };
       } else if (period === 'month') {
-        w.innerHTML = `<button id="p-prev" class="icon-btn">‹</button><input type="month" id="p-month" value="${pMonth}" style="width:auto"><button id="p-next" class="icon-btn">›</button><button id="p-cur" style="padding:7px 12px;border-radius:999px;font-size:12px">Current</button>`;
+        w.innerHTML = `<button id="p-prev" class="icon-btn">‹</button><input type="month" id="p-month" value="${pMonth}" style="width:auto" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other"><button id="p-next" class="icon-btn">›</button><button id="p-cur" style="padding:7px 12px;border-radius:999px;font-size:12px">Current</button>`;
         $('#p-month').onchange = e => { if (e.target.value) { pMonth = e.target.value; stats(); } };
         $('#p-prev').onclick = () => { const [y, m] = pMonth.split('-').map(Number); pMonth = iso(new Date(Date.UTC(y, m - 2, 1))).slice(0, 7); renderPicker(); stats(); };
         $('#p-next').onclick = () => { const [y, m] = pMonth.split('-').map(Number); pMonth = iso(new Date(Date.UTC(y, m, 1))).slice(0, 7); renderPicker(); stats(); };
@@ -3054,6 +3056,21 @@
       updateCloudUI('Signed out');
       toast('Signed out from cloud sync');
     };
+
+
+    // Disable browser autofill & password-save prompts on all non-auth inputs (including dynamic ones)
+    function disableNonAuthAutofill() {
+      document.querySelectorAll('input').forEach(inp => {
+        if (inp.id === 'cloud-email' || inp.id === 'cloud-pass') return;
+        if (inp.type === 'checkbox' || inp.type === 'range' || inp.type === 'file') return;
+        inp.setAttribute('autocomplete', 'off');
+        inp.setAttribute('data-lpignore', 'true');
+        inp.setAttribute('data-1p-ignore', 'true');
+        inp.setAttribute('data-form-type', 'other');
+      });
+    }
+    disableNonAuthAutofill();
+    new MutationObserver(disableNonAuthAutofill).observe(document.body, { childList: true, subtree: true });
 
     initCloudSync();
     fetchDhakaWeather();
