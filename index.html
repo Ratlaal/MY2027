@@ -1373,7 +1373,7 @@
             ['sleep', 'Sleep'], ['steps', 'Steps'], ['screen', 'Screen time'],
             ['study', 'Study & Focus'], ['priorities', 'Top 3 Priorities'], ['weight', 'Weight'],
             ['cal', 'Calories'], ['water', 'Water'], ['workout', 'Workout'],
-            ['mood', 'Mood'], ['did', 'Customize in settings'], ['salat', 'Prayer'],
+            ['mood', 'Mood'], ['did', 'Customize here'], ['salat', 'Prayer'],
             ['spent', 'Spent today'], ['good', 'One good thing']
           ];
 
@@ -1383,7 +1383,7 @@
     let seasonMode = get('season', 'auto');
     let festivalMode = get('festival', 'auto');
     let hijriOffset = get('hijriOffset', 0);
-    let didLabel = get('didLabel', 'Customize in settings');
+    let didLabel = get('didLabel', 'Customize here');
     let hiddenCards = get('hiddenCards', []);
 
     const salatCount = e => e?.salat ? SALAT_KEYS.filter(k => e.salat[k]).length : 0;
