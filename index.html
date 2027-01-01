@@ -1112,6 +1112,7 @@
           </div>
           <div class="chips" style="margin-top:12px">
             <button type="button" id="cloud-signin" class="primary">Sign in &amp; Sync</button>
+            <button type="button" id="cloud-signup">Create account</button>
           </div>
         </div>
         <div id="cloud-account-box" hidden>
@@ -3023,6 +3024,26 @@
       toast('Signed in! Syncing…');
       await pullAllCloud();
       await startCloudRealtime();
+    };
+    $('#cloud-signup').onclick = async () => {
+      if (!sb) { toast('Paste your Supabase URL & anon key in the HTML file first'); return; }
+      const email = $('#cloud-email').value.trim();
+      const password = $('#cloud-pass').value;
+      if (!email || !password) { toast('Enter an email and password (6+ chars)'); return; }
+      updateCloudUI('Creating account…');
+      const { data: res, error } = await sb.auth.signUp({ email, password });
+      if (error) { updateCloudUI('Sign up failed'); toast(error.message); return; }
+      if (res?.session?.user) {
+        cloudUser = res.user;
+        $('#cloud-pass').value = '';
+        updateCloudUI('Connected ✓');
+        toast('Account created! Syncing…');
+        await pullAllCloud();
+        await startCloudRealtime();
+      } else {
+        updateCloudUI('Verify email');
+        toast('Check your inbox to confirm your account, then sign in.');
+      }
     };
     $('#cloud-sync-now').onclick = () => pullAllCloud();
     $('#cloud-push-all').onclick = () => pushAllLocalCloud();
